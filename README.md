@@ -1,16 +1,56 @@
-## Авито — Hack&Change 2026 ([AI-buddy](https://github.com/e-th3r/ai-buddy))
+## <img src="./assets/avito-mark.svg" width="24" height="24" align="absmiddle" alt="Авито">&nbsp; Авито
 
-Участие в хакатоне **Hack&Change 2026** (Changellenge >>) по кейсу **Авито** «AI-buddy: ИИ-наставник для стажёров».
+### Hack&Change 2026 — [AI-buddy](https://github.com/e-th3r/ai-buddy)
 
-**Технический результат:**
-- Реализован рабочий прототип ИИ-наставника на стеке Авито: **Go** (`net/http`, `database/sql`), **PostgreSQL** / SQLite, **React + TypeScript** (TanStack Query, Zustand, Zod, дизайн-токены Авито), multi-stage **Docker Compose**.
-- Единый слой бизнес-логики (`internal/services`) обслуживает REST API, инструменты чат-агента (`function calling`, до 5 раундов, 7 инструментов) и отдельный **MCP-сервер** (`stdio`, JSON-RPC 2.0).
-- Подключение LLM без привязки к вендору через OpenAI-совместимый REST API (YandexGPT 5 Pro, OpenAI) и детерминированный offline-мок с теми же контрактами инструментов.
-- Политика автономии и безопасность: рутинные операции выполняются сразу, критические (прод-доступы, отпуск, длинный отгул) — через черновик с подтверждением; права проверяются на сервере, а не в промпте.
-- Поиск по базе знаний на **BM25 + русском стемминге** с источниками, асинхронный `POST /api/chat` (`202 Accepted`, отклик интерфейса < 1 с) и сбор метрик пользы (`GET /api/metrics`).
-- **208 автотестов** (покрытие **89%** прикладного кода на Go и **99%** фронтенда при требовании кейса >80%) и **7 SDD-спецификаций**.
+> Прототип на стеке Авито · **208 тестов** (89% Go / 99% TS, порог >80%) · отклик **< 1 с** · **7 MCP** · **7 SDD-спецификаций**
 
----
+<table>
+  <tr>
+    <td width="175" valign="top"><b>Стек и поставка</b></td>
+    <td>Go (<code>net/http</code>, <code>database/sql</code>), PostgreSQL / SQLite, React + TypeScript (TanStack Query, Zustand, Zod, дизайн-токены Авито), multi-stage Docker Compose</td>
+  </tr>
+  <tr>
+    <td width="175" valign="top"><b>Ядро и MCP</b></td>
+    <td>Единый слой <code>internal/services</code> для REST API, инструментов чат-агента (<code>function calling</code>, до 5 раундов, 7 инструментов) и отдельного <code>stdio</code> MCP-сервера (JSON-RPC 2.0)</td>
+  </tr>
+  <tr>
+    <td width="175" valign="top"><b>LLM и RAG</b></td>
+    <td>Подключение LLM без привязки к вендору через OpenAI-совместимый REST (YandexGPT 5 Pro, OpenAI) + детерминированный offline-мок с теми же контрактами; поиск по базе знаний на BM25 с русским стеммингом и ссылками на источники</td>
+  </tr>
+  <tr>
+    <td width="175" valign="top"><b>Автономия и UX</b></td>
+    <td>Рутинные операции выполняются сразу, критические (прод-доступы, отпуск, длинный отгул) уходят в черновик с подтверждением в один клик; права проверяет сервер, а не промпт; асинхронный <code>POST /api/chat</code> (<code>202 Accepted</code>) и телеметрия <code>GET /api/metrics</code></td>
+  </tr>
+</table>
+
+### Avito ML Cup 2026 — Персональное ранжирование · [лидерборд ODS](https://ods.ai/competitions/avitotechrecsys2026/leaderboard/private)
+
+> Соло · **73 / 843 команд** (**топ-9%**, 2030 участников, 17 сабмитов) · Private NDCG **`0.39620`** · Public **`0.39468`** (+1 на привате)
+
+<table>
+  <tr>
+    <td width="175" valign="top"><b>Задача</b></td>
+    <td>Персональное ранжирование рекомендательной ленты главной страницы Авито: <b>3,15 млн</b> обучающих фидов (<b>246,7 млн</b> кандидатов), до 300 объявлений в фиде, до 256 событий истории пользователя, 128-мерные <code>int8</code>-эмбеддинги, метрика full-list <b>NDCG</b></td>
+  </tr>
+  <tr>
+    <td width="175" valign="top"><b>Свой пайплайн</b></td>
+    <td>Потоковая распаковка и кеширование <code>int8</code>-эмбеддингов (PyTorch, CatBoost, Polars/NumPy), локальный NDCG-валидатор с пессимистичным tie-breaking, leak-free признаки популярности; эволюция от <b>CatBoost YetiRank</b> (<code>0.3667</code> val / <code>0.3571</code> public) и <b>MLP RankNet</b> до последовательного <b>mono-transformer</b> поверх сырой истории и кросс-семейных z-score блендов (<code>0.3709</code> val / <code>0.3615</code> public)</td>
+  </tr>
+  <tr>
+    <td width="175" valign="top"><b>100% данных</b></td>
+    <td>Адаптация и масштабирование трансформерного пайплайна (<code>avito_ranker</code> / <code>hivaze</code>): <b>10 self-supervised Trajectory Encoders</b>, 34 full-view признака (leak-free co-visitation, популярность без будущих снапшотов пользователя, контекст near-duplicates внутри фида) и 27 popularity-light признаков для устойчивости к устареванию популярности на тесте</td>
+  </tr>
+  <tr>
+    <td width="175" valign="top"><b>Дистилляция</b></td>
+    <td>6 click-label учителей (4 Transformer + 2 Bi-GRU) → knowledge distillation (<code>0.5</code> клики + <code>0.5</code> softmax учителей) с оптимизатором <b>Muon</b> в <b>12 трансформеров-студентов</b> шириной <code>d=192</code> (8 full-view + 4 popularity-light) → 5-fold × 3-seed GroupKFold (по <code>user_id</code>) дообучение на валидационных днях с 42 дополнительными признаками</td>
+  </tr>
+  <tr>
+    <td width="175" valign="top"><b>Ансамбль и инфра</b></td>
+    <td>Пер-фидовая z-нормализация, 50/50 микс train-only и fine-tuned веток и адаптивный вес popularity-light на коротких фидах (<code>&lt; 50</code> кандидатов) дали <b>val NDCG <code>0.40120</code></b> (+0.00221 к ансамблю учителей <code>0.39899</code>); 6-ступенчатый pre-submission gate (<code>has_later</code>); отказоустойчивый multi-GPU раннер <code>strict_plan_a</code> с авто-резюмом, синхронизацией артефактов и стриминговой очисткой диска на <b>2× RTX PRO 6000 96 GB</b> (Vast.ai / Colab / Kaggle)</td>
+  </tr>
+</table>
+
+<p><img src="./assets/avito-bar.svg" width="100%" alt=""></p>
 
 ## 🔨 Currently building — **quake.su** tournament platform
 
