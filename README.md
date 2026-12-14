@@ -1,3 +1,17 @@
+## Авито — Hack&Change 2026 ([AI-buddy](https://github.com/e-th3r/ai-buddy))
+
+Участие в хакатоне **Hack&Change 2026** (Changellenge >>) по кейсу **Авито** «AI-buddy: ИИ-наставник для стажёров».
+
+**Технический результат:**
+- Реализован рабочий прототип ИИ-наставника на стеке Авито: **Go** (`net/http`, `database/sql`), **PostgreSQL** / SQLite, **React + TypeScript** (TanStack Query, Zustand, Zod, дизайн-токены Авито), multi-stage **Docker Compose**.
+- Единый слой бизнес-логики (`internal/services`) обслуживает REST API, инструменты чат-агента (`function calling`, до 5 раундов, 7 инструментов) и отдельный **MCP-сервер** (`stdio`, JSON-RPC 2.0).
+- Подключение LLM без привязки к вендору через OpenAI-совместимый REST API (YandexGPT 5 Pro, OpenAI) и детерминированный offline-мок с теми же контрактами инструментов.
+- Политика автономии и безопасность: рутинные операции выполняются сразу, критические (прод-доступы, отпуск, длинный отгул) — через черновик с подтверждением; права проверяются на сервере, а не в промпте.
+- Поиск по базе знаний на **BM25 + русском стемминге** с источниками, асинхронный `POST /api/chat` (`202 Accepted`, отклик интерфейса < 1 с) и сбор метрик пользы (`GET /api/metrics`).
+- **208 автотестов** (покрытие **89%** прикладного кода на Go и **99%** фронтенда при требовании кейса >80%) и **7 SDD-спецификаций**.
+
+---
+
 ## 🔨 Currently building — **quake.su** tournament platform
 
 ![PHP](https://img.shields.io/badge/PHP-8.3-777BB4?style=flat-square&logo=php&logoColor=white)
