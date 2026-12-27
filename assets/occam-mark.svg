@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="26" height="26" role="img" aria-label="OccamRouter">
+  <defs>
+    <linearGradient id="occam-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="occam-bot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="occam-blade" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#occam-top)" d="M26.02 6.78 A13.6 13.6 0 0 0 6.78 26.02 L11.45 21.35 A7 7 0 0 1 21.35 11.45 Z"/>
+  <path fill="url(#occam-bot)" d="M9.98 29.22 A13.6 13.6 0 0 0 29.22 9.98 L24.55 14.65 A7 7 0 0 1 14.65 24.55 Z"/>
+  <polygon fill="url(#occam-blade)" points="31.2,4.8 19.05,19.05 4.8,31.2 16.95,16.95"/>
+</svg>

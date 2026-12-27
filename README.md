@@ -102,6 +102,40 @@
 
 <p><img src="./assets/avito-bar.svg" width="100%" alt=""></p>
 
+## <img src="./assets/occam-mark.svg" width="24" height="24" align="absmiddle" alt="OccamRouter">&nbsp; OccamRouter
+
+### Каскадный роутер для LLM — [e-th3r/OccamRouter](https://github.com/e-th3r/OccamRouter)
+
+> *«Самая дешёвая достаточная модель»* · **Python-библиотека** и **OpenAI-прокси** · **145 тестов** · **CI** · **MIT**
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/occam-flow-dark.svg">
+    <img src="./assets/occam-flow-light.svg" width="100%" alt="Схема каскадного роутинга OccamRouter: Запрос → Razor (правила и классический ML, $0) → Лёгкая LLM и проверка качества → Флагман для сложных задач">
+  </picture>
+</p>
+
+<table>
+  <tr>
+    <td width="200" valign="top"><img src="./assets/icons/occam-route.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; <b>Идея и каскад</b></td>
+    <td>Подбирает самый дешёвый способ решить задачу без потери качества: простые запросы мгновенно закрывают правила и классический ML (<b>Razor</b>) без вызова API, основной поток — лёгкая LLM с проверкой ответа, а сложные автоматически уходят на флагман</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top"><img src="./assets/icons/occam-plug.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; <b>Подключение</b></td>
+    <td>Лёгкая <b>Python-библиотека</b> (<code>occam-router</code> на базе LiteLLM и YAML-конфигов) и готовый <b>OpenAI-совместимый прокси</b> на FastAPI — для перехода на умный роутинг достаточно указать <code>model="auto"</code></td>
+  </tr>
+  <tr>
+    <td width="200" valign="top"><img src="./assets/icons/occam-gauge.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; <b>Цена и контроль</b></td>
+    <td>В каждом ответе возвращается понятная телеметрия (<code>x_occam</code>): реальная стоимость, экономия, маршрут по ступеням и причина решения; пороги проверки качества калибруются по данным вместо ручного подбора</td>
+  </tr>
+  <tr>
+    <td width="200" valign="top"><img src="./assets/icons/occam-chart.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; <b>Бенчмарк и тесты</b></td>
+    <td>Встроенный бенчмарк на базе <b>RouterBench</b> для сравнения экономии и качества с базовыми стратегиями, локальный прогон на реальных задачах, <b>145 автотестов</b> и детерминированный контроль метрик в GitHub Actions</td>
+  </tr>
+</table>
+
+<p><img src="./assets/occam-bar.svg" width="100%" alt=""></p>
+
 ## <img src="./assets/quake-mark.svg" width="24" height="24" align="absmiddle" alt="quake.su">&nbsp; quake.su
 
 ### Tournament platform · [quake.su](https://quake.su) · [RQWL](https://rqwl.quake.su) · [ThunderDome](https://td.quake.su) · [Dinosaurus&Noobs](https://din.quake.su)

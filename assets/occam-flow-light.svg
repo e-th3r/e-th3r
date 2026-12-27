@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 206" width="880" height="206" role="img" aria-label="Схема каскадного роутинга OccamRouter">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <linearGradient id="header-dot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <radialGradient id="glow-s1" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-s2" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-s3" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-s1"><rect x="148" y="56" width="206" height="96" rx="12"/></clipPath>
+    <clipPath id="clip-s2"><rect x="400" y="56" width="206" height="96" rx="12"/></clipPath>
+    <clipPath id="clip-s3"><rect x="652" y="56" width="206" height="96" rx="12"/></clipPath>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="0.5" y="0.5" width="879" height="205" rx="14" fill="url(#bg)" stroke="#D0D7DE"/>
+
+  <!-- Header -->
+  <circle cx="27" cy="20.5" r="4" fill="url(#header-dot)"/>
+  <text x="39" y="24.5" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.7">КАСКАДНЫЙ РОУТИНГ</text>
+  <text x="858" y="24.5" text-anchor="end" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Сначала дешевле · Флагман только для сложных задач</text>
+  <line x1="22" y1="40" x2="858" y2="40" stroke="#E5E9EF" stroke-width="1"/>
+
+  <!-- Input node -->
+  <rect x="22" y="72" width="100" height="64" rx="11" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <text x="72" y="98" text-anchor="middle" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Запрос</text>
+  <rect x="30" y="108" width="84" height="19" rx="5" fill="#F3F5F7" stroke="#E1E6EC"/>
+  <text x="72" y="121" text-anchor="middle" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="10">model="auto"</text>
+
+  <!-- Arrow 0 -> 1 -->
+  <line x1="122" y1="104" x2="141" y2="104" stroke="#8C959F" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="147,104 140,100 140,108" fill="#8C959F"/>
+
+  <!-- Stage 1: Razor -->
+  <rect x="148" y="56" width="206" height="96" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <rect x="148" y="56" width="206" height="96" rx="12" fill="url(#glow-s1)" clip-path="url(#clip-s1)"/>
+  <rect x="162" y="56.5" width="178" height="2.5" rx="1.25" fill="#10B981"/>
+  <rect x="162" y="67" width="98" height="20" rx="10" fill="#10B981" fill-opacity="0.11"/>
+  <text x="211" y="80.5" text-anchor="middle" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.3">СТУПЕНЬ 0 · $0</text>
+  <text x="162" y="109" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Razor</text>
+  <text x="162" y="126.5" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Правила и классический ML</text>
+  <text x="162" y="142" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Мгновенно, без вызова API</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <text x="377" y="95" text-anchor="middle" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5">дальше</text>
+  <line x1="354" y1="104" x2="393" y2="104" stroke="#8C959F" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="399,104 392,100 392,108" fill="#8C959F"/>
+
+  <!-- Stage 2: Cheap LLM + Verifier -->
+  <rect x="400" y="56" width="206" height="96" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <rect x="400" y="56" width="206" height="96" rx="12" fill="url(#glow-s2)" clip-path="url(#clip-s2)"/>
+  <rect x="414" y="56.5" width="178" height="2.5" rx="1.25" fill="#14B8A6"/>
+  <rect x="414" y="67" width="136" height="20" rx="10" fill="#14B8A6" fill-opacity="0.11"/>
+  <text x="482" y="80.5" text-anchor="middle" fill="#0D9488" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.3">СТУПЕНЬ 1 · ЭКОНОМИЯ</text>
+  <text x="414" y="109" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Лёгкая LLM + Судья</text>
+  <text x="414" y="126.5" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Быстрая модель и проверка</text>
+  <text x="414" y="142" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Закрывает основной поток</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <text x="629" y="95" text-anchor="middle" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5">сложно</text>
+  <line x1="606" y1="104" x2="645" y2="104" stroke="#8C959F" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="651,104 644,100 644,108" fill="#8C959F"/>
+
+  <!-- Stage 3: Reference LLM -->
+  <rect x="652" y="56" width="206" height="96" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <rect x="652" y="56" width="206" height="96" rx="12" fill="url(#glow-s3)" clip-path="url(#clip-s3)"/>
+  <rect x="666" y="56.5" width="178" height="2.5" rx="1.25" fill="#F59E0B"/>
+  <rect x="666" y="67" width="126" height="20" rx="10" fill="#F59E0B" fill-opacity="0.12"/>
+  <text x="729" y="80.5" text-anchor="middle" fill="#B45309" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="0.3">СТУПЕНЬ 2 · ЭТАЛОН</text>
+  <text x="666" y="109" fill="#1F2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">Флагманская LLM</text>
+  <text x="666" y="126.5" fill="#57606A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Сильная модель по эскалации</text>
+  <text x="666" y="142" fill="#6E7781" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Гарантированное качество</text>
+
+  <!-- Exit 1 -->
+  <line x1="251" y1="152" x2="251" y2="167" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="198" y="167" width="106" height="24" rx="12" fill="#10B981" fill-opacity="0.10" stroke="#10B981" stroke-opacity="0.32"/>
+  <polyline points="211,179.2 214,182 219.5,176" fill="none" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="226" y="182.5" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Ответ за $0</text>
+
+  <!-- Exit 2 -->
+  <line x1="503" y1="152" x2="503" y2="167" stroke="#14B8A6" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="436" y="167" width="134" height="24" rx="12" fill="#14B8A6" fill-opacity="0.10" stroke="#14B8A6" stroke-opacity="0.32"/>
+  <polyline points="449,179.2 452,182 457.5,176" fill="none" stroke="#0D9488" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="464" y="182.5" fill="#0D9488" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Принято судьёй</text>
+
+  <!-- Exit 3 -->
+  <line x1="755" y1="152" x2="755" y2="167" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="683" y="167" width="144" height="24" rx="12" fill="#F59E0B" fill-opacity="0.11" stroke="#F59E0B" stroke-opacity="0.35"/>
+  <polyline points="696,179.2 699,182 704.5,176" fill="none" stroke="#B45309" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="711" y="182.5" fill="#B45309" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Эталонный ответ</text>
+</svg>
