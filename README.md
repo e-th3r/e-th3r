@@ -1,3 +1,53 @@
+## <img src="./assets/skills-mark.svg" width="24" height="24" align="absmiddle" alt="">&nbsp; Технические навыки
+
+> **ML / MLOps** (DL, LLM, RAG, ансамбли, векторный поиск) · **Математическая база** (линал, матанализ, тервер и матстат, дифуры, численные методы)
+
+<table>
+  <tr>
+    <td width="200" valign="middle"><img src="./assets/icons/skill-ml.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; <b>Фреймворки ML</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/pytorch.svg"><img src="./assets/skills/light/pytorch.svg" width="72" height="66" align="absmiddle" alt="PyTorch" title="PyTorch"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/tensorflow.svg"><img src="./assets/skills/light/tensorflow.svg" width="72" height="66" align="absmiddle" alt="TensorFlow" title="TensorFlow"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/catboost.svg"><img src="./assets/skills/light/catboost.svg" width="72" height="66" align="absmiddle" alt="CatBoost" title="CatBoost"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/scikitlearn.svg"><img src="./assets/skills/light/scikitlearn.svg" width="72" height="66" align="absmiddle" alt="scikit-learn" title="scikit-learn"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/pandas.svg"><img src="./assets/skills/light/pandas.svg" width="72" height="66" align="absmiddle" alt="pandas" title="pandas"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/numpy.svg"><img src="./assets/skills/light/numpy.svg" width="72" height="66" align="absmiddle" alt="NumPy" title="NumPy"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" valign="middle"><img src="./assets/icons/skill-code.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; <b>Языки</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/python.svg"><img src="./assets/skills/light/python.svg" width="72" height="66" align="absmiddle" alt="Python" title="Python"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/go.svg"><img src="./assets/skills/light/go.svg" width="72" height="66" align="absmiddle" alt="Go" title="Go"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/cpp.svg"><img src="./assets/skills/light/cpp.svg" width="72" height="66" align="absmiddle" alt="C++" title="C++"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/c.svg"><img src="./assets/skills/light/c.svg" width="72" height="66" align="absmiddle" alt="C" title="C"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/sql.svg"><img src="./assets/skills/light/sql.svg" width="72" height="66" align="absmiddle" alt="SQL" title="SQL"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/matlab.svg"><img src="./assets/skills/light/matlab.svg" width="72" height="66" align="absmiddle" alt="MATLAB" title="MATLAB"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" valign="middle"><img src="./assets/icons/skill-git.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; <b>MLOps и Git</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/git.svg"><img src="./assets/skills/light/git.svg" width="72" height="66" align="absmiddle" alt="Git" title="Git (GitFlow)"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/github.svg"><img src="./assets/skills/light/github.svg" width="72" height="66" align="absmiddle" alt="GitHub" title="GitHub"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/gitlab.svg"><img src="./assets/skills/light/gitlab.svg" width="72" height="66" align="absmiddle" alt="GitLab" title="GitLab"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/dvc.svg"><img src="./assets/skills/light/dvc.svg" width="72" height="66" align="absmiddle" alt="DVC" title="DVC"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" valign="middle"><img src="./assets/icons/skill-cloud.svg" width="16" height="16" align="absmiddle" alt="">&nbsp; <b>Облака и БД</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/aws.svg"><img src="./assets/skills/light/aws.svg" width="72" height="66" align="absmiddle" alt="AWS" title="AWS (S3, EC2)"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/gcp.svg"><img src="./assets/skills/light/gcp.svg" width="72" height="66" align="absmiddle" alt="GCP" title="Google Cloud Platform"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/heroku.svg"><img src="./assets/skills/light/heroku.svg" width="72" height="66" align="absmiddle" alt="Heroku" title="Heroku"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/postgresql.svg"><img src="./assets/skills/light/postgresql.svg" width="72" height="66" align="absmiddle" alt="PostgreSQL" title="PostgreSQL"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/skills/dark/faiss.svg"><img src="./assets/skills/light/faiss.svg" width="72" height="66" align="absmiddle" alt="FAISS" title="FAISS (Vector DB)"></picture>
+    </td>
+  </tr>
+</table>
+
+<p><img src="./assets/skills-bar.svg" width="100%" alt=""></p>
+
 ## <img src="./assets/avito-mark.svg" width="24" height="24" align="absmiddle" alt="Авито">&nbsp; Авито
 
 ### Hack&Change 2026 — [AI-buddy](https://github.com/e-th3r/ai-buddy)

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 66" width="72" height="66" role="img" aria-label="CatBoost">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FA"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#FFCC00" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#FFCC00" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="71" height="65" rx="11" fill="url(#bg)" stroke="#D0D7DE"/>
+  <rect x="1" y="1" width="70" height="64" rx="10.5" fill="url(#glow)"/>
+  <svg x="21.00" y="10.00" width="30" height="28" viewBox="0 4 136 126"><polygon fill="#FFCC00" points="2,9 100,9 134,67 100,125 2,125"/><line x1="61.25" y1="89.5" x2="29.5" y2="60" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/><line x1="61.25" y1="89.5" x2="47" y2="42" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/><line x1="61.25" y1="89.5" x2="75.5" y2="42" stroke="#FF0000" stroke-width="4.2" stroke-linecap="round"/><line x1="61.25" y1="89.5" x2="93" y2="60" stroke="#FFFFFF" stroke-width="4.2" stroke-linecap="round"/><circle cx="29.5" cy="60" r="8.8" fill="#FFFFFF"/><circle cx="47" cy="42" r="12.2" fill="#FFFFFF"/><circle cx="75.5" cy="42" r="12.2" fill="#FF0000"/><circle cx="93" cy="60" r="8.8" fill="#FFFFFF"/><circle cx="61.25" cy="89.5" r="18.2" fill="#FF0000"/></svg>
+  <text x="36" y="56.5" text-anchor="middle" fill="#24292F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500">CatBoost</text>
+</svg>
